@@ -1,0 +1,122 @@
+1.Create a Xml program to create Job Listing
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="Contact.css"?>
+
+<employees>
+
+<employee>
+<detail>Employee details</detail>
+<name>Ram kumar</name>
+<phone>8068381739</phone>
+<email>ram@gmail.com</email>
+<designation>software Engineer</designation>
+<salary>20,000</salary>
+</employee>
+
+<employee>
+<name>Jaya kumar</name>
+<phone>806273910</phone>
+<email>kumar@gmail.com</email>
+<salary>50,000</salary>
+<designation>hardware Engineer</designation>
+</employee>
+
+<employee>
+<name>Anu Priya</name>
+<phone>901273910</phone>
+<email>priya@gmail.com</email>
+<salary>40,000</salary>
+<designation>programmer</designation>
+</employee>
+
+</employees>
+
+2.Converting Lowercase to Uppercase Using JavaScript
+<html>
+<head>
+<script type = "text/javascript">
+function upper()
+{
+var upper = document.form1.string.value.toUpperCase();document.form1.string.value = upper;
+}
+</script>
+</head>
+<body>
+<form name= "form1">
+<table>
+<tr>
+<td>Enter string</td>
+<td><input type = "text" name = "string"/></td>
+</tr>
+<tr>
+<td><input type = "button" value = "convert" onclick = "upper()"></td>
+</tr>
+</table>
+</form>
+</body>
+</html>
+
+
+3.Create a JavaScript code to Display Date and Time
+<html>
+<body>
+<h1>my first javascript</h1>
+<button type="button" Onclick="document.getElementById('demo').innerHTML=Date()">
+click me to display date and time
+</button>
+<p id="demo"></p>
+</body>
+</html>
+
+
+4.Create a JavaScript Block Validates User name and Password
+
+
+
+<html>
+<head>
+<script language="javascript">
+function validate()
+{
+var lid=f1.t1.value;
+var pwd=f1.t2.value;
+if(lid=="")
+alert("Enter Login ID");
+else if(pwd=="")
+alert("Enter Password");
+else if(lid.length<6)
+alert("Login ID Should be Minimum Of 6 Chars");
+else if(pwd.length<6)
+alert("Password Should be Minimum Of 6 Chars");
+else
+{
+for(i=0;i<lid.length;i++)
+{ x=lid.charAt(i); if(x=='0' || x=='1' || x=='2' || x=='3' || x=='4' || x=='5' || x=='6' || x=='7' || x=='8' || x=='9')
+{
+c=1;
+break;
+}
+else c=0;
+}
+}
+if(c==1)
+alert("Login ID Should Contain Only Alphabets");
+else
+alert("LOGIN SUCCESSFULL");
+}
+</script>
+</head>
+<body>
+<basefont face="Cambria" size="4">
+<br> <img src="F:\shanmuga priya\correct program with output\jelly.jpg " width=”100” height=”300” align="right">
+<center> <font face="Brush Script MT" size="5" color="purple"><b>Enter Login Details:</b></font>
+</center>
+<form name="f1" method="post" onSubmit="validate()">
+<table align="center" width="100" height="150" cellspacing=15>
+<tr> <td><b>Login ID:</b></td> <td><input type="text" name="t1">
+</td> </tr> <tr> <td><b>Password:</b></td> <td><input type="password" name="t2"></td>
+</tr> <tr align="center"> <td><input type="submit" name="b1" value="Submit"></td>
+<td><input type="reset" name="b2" value="Reset"></td> </tr> </table>
+</form>
+</basefont> </body> </html>
